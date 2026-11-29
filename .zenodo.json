@@ -5,20 +5,20 @@
   "creators": [
     {
       "name": "Mitani, Tomoki T.",
-      "affiliation": "Laboratory for Synthetic Biology, RIKEN Center for Biosystems Dynamics Research, Suita, Osaka, Japan; Department of Systems Biology, Graduate School of Medicine, Osaka University, Suita, Osaka, Japan; Department of Neurology, Graduate School of Medicine, Osaka University, Suita, Osaka, Japan; Department of Systems Pharmacology, Graduate School of Medicine, The University of Tokyo, Bunkyo-ku, Tokyo, Japan; Department of Clinical and Translational Brain Research, Field for Brain Health and Prevention, Brain Research Institute, Niigata University, Niigata, Japan; Division of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden",
+      "affiliation": "Laboratory for Synthetic Biology, RIKEN Center for Biosystems Dynamics Research, Suita, Osaka, Japan; Department of Systems Biology, Graduate School of Medicine, The University of Osaka, Suita, Osaka, Japan; Department of Neurology, Graduate School of Medicine, The University of Osaka, Suita, Osaka, Japan; Department of Systems Pharmacology, Graduate School of Medicine, The University of Tokyo, Bunkyo-ku, Tokyo, Japan; Department of Clinical and Translational Brain Research, Field for Brain Health and Prevention, Brain Research Institute, Niigata University, Niigata, Japan; Division of Molecular Neurobiology, Department of Medical Biochemistry and Biophysics, Karolinska Institutet, Stockholm, Sweden",
       "orcid": "0009-0007-6995-7053"
     },
     {
       "name": "Beck, Goichi",
-      "affiliation": "Department of Neurology, Graduate School of Medicine, Osaka University, Suita, Osaka, Japan"
+      "affiliation": "Department of Neurology, Graduate School of Medicine, The University of Osaka, Suita, Osaka, Japan"
     },
     {
       "name": "Baba, Kousuke",
-      "affiliation": "Department of Neurology, Graduate School of Medicine, Osaka University, Suita, Osaka, Japan"
+      "affiliation": "Department of Neurology, Graduate School of Medicine, The University of Osaka, Suita, Osaka, Japan"
     },
     {
       "name": "Yamaura, Kosei",
-      "affiliation": "Laboratory for Synthetic Biology, RIKEN Center for Biosystems Dynamics Research, Suita, Osaka, Japan; Department of Systems Biology, Graduate School of Medicine, Osaka University, Suita, Osaka, Japan"
+      "affiliation": "Laboratory for Synthetic Biology, RIKEN Center for Biosystems Dynamics Research, Suita, Osaka, Japan; Department of Systems Biology, Graduate School of Medicine, The University of Osaka, Suita, Osaka, Japan"
     },
     {
       "name": "Hijioka, Masanori",
@@ -26,7 +26,7 @@
     },
     {
       "name": "Hayakawa, Hideki",
-      "affiliation": "Department of Neurology, Graduate School of Medicine, Osaka University, Suita, Osaka, Japan; Department of Child Development and Molecular Brain Science, United Graduate School of Child Development, Osaka University, Suita, Osaka, Japan"
+      "affiliation": "Department of Neurology, Graduate School of Medicine, The University of Osaka, Suita, Osaka, Japan; Department of Child Development and Molecular Brain Science, United Graduate School of Child Development, The University of Osaka, Suita, Osaka, Japan"
     },
     {
       "name": "Yamada, Rikuhiro G.",
@@ -51,11 +51,11 @@
     },
     {
       "name": "Ikenaka, Kensuke",
-      "affiliation": "Department of Neurology, Graduate School of Medicine, Osaka University, Suita, Osaka, Japan"
+      "affiliation": "Department of Neurology, Graduate School of Medicine, The University of Osaka, Suita, Osaka, Japan"
     },
     {
       "name": "Jiang, Shiying",
-      "affiliation": "Department of Neurology, Graduate School of Medicine, Osaka University, Suita, Osaka, Japan"
+      "affiliation": "Department of Neurology, Graduate School of Medicine, The University of Osaka, Suita, Osaka, Japan"
     },
     {
       "name": "Shimada, Hitoshi",
@@ -67,11 +67,11 @@
     },
     {
       "name": "Mochizuki, Hideki",
-      "affiliation": "Department of Neurology, Graduate School of Medicine, Osaka University, Suita, Osaka, Japan; National Hospital Organization Osaka Toneyama Medical Center, Osaka, Japan"
+      "affiliation": "Department of Neurology, Graduate School of Medicine, The University of Osaka, Suita, Osaka, Japan; National Hospital Organization Osaka Toneyama Medical Center, Osaka, Japan"
     },
     {
       "name": "Ueda, Hiroki R.",
-      "affiliation": "Laboratory for Synthetic Biology, RIKEN Center for Biosystems Dynamics Research, Suita, Osaka, Japan; Department of Systems Biology, Graduate School of Medicine, Osaka University, Suita, Osaka, Japan; Department of Systems Pharmacology, Graduate School of Medicine, The University of Tokyo, Bunkyo-ku, Tokyo, Japan; Department of Systems Biology, Institute of Life Science, Kurume University, Fukuoka, Japan; Institute for Quantum Life Science, National Institutes for Quantum Science and Technology, Chiba, Japan",
+      "affiliation": "Laboratory for Synthetic Biology, RIKEN Center for Biosystems Dynamics Research, Suita, Osaka, Japan; Department of Systems Biology, Graduate School of Medicine, The University of Osaka, Suita, Osaka, Japan; Department of Systems Pharmacology, Graduate School of Medicine, The University of Tokyo, Bunkyo-ku, Tokyo, Japan; Department of Systems Biology, Institute of Life Science, Kurume University, Fukuoka, Japan; Institute for Quantum Life Science, National Institutes for Quantum Science and Technology, Chiba, Japan",
       "orcid": "0000-0001-8342-9176"
     }
   ],

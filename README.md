@@ -13,22 +13,21 @@ This repository provides the source code and analysis notebooks for whole-brain-
 - **Voxel resolution:** 0.65 × 0.65 × 2.5 µm (xyz, 10× cellular imaging)
 - **ROI size:** 2048 × 2060 (effective 2048 × 2048)
 - **Bit depth:** 16-bit grayscale images
-- **Channels:** Neurons (`anti-NeuN`), Microglia (`anti-Iba1`), Cell nuclei (`BOBO-1`)
+- **Channels:** Neurons (`anti-NeuN`), Microglia (`anti-Iba1`), Cell nuclei (`BOBO-1`) *(note: the 8-week Neuron Atlas reference cohort `WT_2m` is 2-channel: `BOBO-1` + `anti-NeuN` only)*
 - **Data volume:** ~15 TB per whole brain (3 channels; >1 PB across all raw whole-brain stacks)
 - **Imaging protocol:** Adapted from [Matsumoto K, et al., *Nature Protocols* (2019)](https://www.nature.com/articles/s41596-019-0240-9). Dorsal (FW) and ventral (RV) Z-stacks are acquired with overlap and stitched in 3D prior to atlas registration.
 
 ## Publicly Available Atlas & Processed Datasets
 All processed Neuron Atlas templates, anatomical/pGM/pWM masks, digitized single-cell coordinates, amyloid-β (Aβ) plaque coordinates, statistical output maps, and a representative 10× d-MOVIE volumetric image stack are publicly accessible (CC BY 4.0) via the **EMBL-EBI BioImage Archive**:
 - **Primary Public Repository (EMBL-EBI BioImage Archive):** [`S-BIAD4432`](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD4432) (`https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD4432`, DOI: `10.6019/S-BIAD4432`)
-- **Mirror Download:** [Google Drive (`Neuron_Atlas` / `pGM_and_pWM_masks` / `Analyzed_cell_distribution_data` / `Results_of_Statistical_Analysis_of_Cell_Distributions`)](https://drive.google.com/drive/folders/1XrRgaWScrQQk3uV722mXu4JfQgIKu4IZ)
 
 ### Directory Structure of Deposited Data
 1. **Available Atlas Data (`Neuron_Atlas/` & `pGM_and_pWM_masks/`):**
-   - **Neuron Atlas cell data** (`xyz` coordinates, cell-type classifications, Allen Brain Atlas annotation IDs): `Neuron_Atlas/SCA_Cellome_data_original.bin` and `Neuron_Atlas/CUBIC-R_Atlas_8w_1_without_NeuN_ver4.csv.gz`
+   - **Neuron Atlas cell data** (`xyz` coordinates, cell-type classifications, Allen Brain Atlas annotation IDs; derived from 2-channel `BOBO-1` + `NeuN` brain `8w_B6JWT_atlas_1`, where the schema-compatibility `Iba1` slot is unused): `Neuron_Atlas/SCA_Cellome_data_original.bin` and `Neuron_Atlas/CUBIC-R_Atlas_8w_1_without_NeuN_ver4.csv.gz`
    - **Averaged 50 µm density template images** compatible with Allen Brain Atlas CCFv3 (10 µm annotation scale): `Neuron_Atlas/iso_50um_R_ver4_nuclear_with_ventricle.tif`, `Neuron_Atlas/iso_50um_R_ver4_nuclear.tif`, and `Neuron_Atlas/iso_50um_R_ver4.tif`
    - **pGM / pWM masks & distance maps** (practical gray matter and practical white matter defined by local neuron ratio at 10 µm scale): `pGM_and_pWM_masks/`
 2. **Available Digitized Single-Cell & Aβ Cohort Data (`Analyzed_cell_distribution_data/`):**
-   - Contains all **27 experimental cohorts analyzed in the manuscript (111 brains total, itemized in `Supplementary Table 1.xlsx`)**: 17 whole-brain NeuN/Iba1/nuclear-stained cell-type cohorts imaged at 10× (`n = 71` brains: `WT_1m`, `WT_2m`, `WT_3m`, `WT_5m`, `WT_7m`, `WT_9m`; `APP_1m`, `APP_3m`, `APP_5m`, `APP_7m`, `APP_9m`; `Saline_2m`, `TMT_2m`; `VCP_WT_2m`, `VCP_mut_2m`; `newVCP_WT_2m`, `newVCP_mut_2m`) plus 10 whole-brain Aβ/Iba1/nuclear-stained cohorts imaged at 0.65× (`n = 40` brains: `WT` and `APP` at `1, 3, 5, 7, and 9 months`, bundled within the corresponding age-group archives). *(Note: An additional 12-month wild-type reference archive `WT_12m`, `n = 3` brains, is archived alongside the repository files for reference and was not included in the 1–9-month manuscript analyses.)*
+   - Contains all **27 experimental cohorts analyzed in the manuscript (111 brains total, itemized in `Supplementary Table 1.xlsx`)**: 17 whole-brain 10× cell-type cohorts (`n = 71` brains: 16 three-channel NeuN/Iba1/nuclear cohorts [`WT_1m`, `WT_3m`, `WT_5m`, `WT_7m`, `WT_9m`; `APP_1m`, `APP_3m`, `APP_5m`, `APP_7m`, `APP_9m`; `Saline_2m`, `TMT_2m`; `VCP_WT_2m`, `VCP_mut_2m`; `newVCP_WT_2m`, `newVCP_mut_2m`; `n = 66`] plus the 2-channel [`BOBO-1` + `NeuN` only, no `Iba1`] Neuron Atlas reference cohort `WT_2m` [`8w_B6JWT_atlas_1`–`5`, `n = 5`]) plus 10 whole-brain Aβ/Iba1/nuclear-stained cohorts imaged at 0.65× (`n = 40` brains: `WT` and `APP` at `1, 3, 5, 7, and 9 months`, bundled within the corresponding age-group archives). *(Note on `WT_2m` vs. `Saline_2m`: because `8w_B6JWT_atlas_1`–`5` were acquired in 2 channels [`BOBO-1` + `NeuN`] specifically for Neuron Atlas construction, `script/1-1-9_pdfCluster.ipynb` copies `NeuN_positive` into the `Iba1` slot solely to preserve 3-channel binary/CSV schema compatibility; those placeholder `Iba1` values are never used in any microglial analysis. All 2-month-old wild-type three-channel NeuN + Iba1 analyses [Fig. 2e–f, Extended Data Fig. 3, Supplementary Figs. 5–10] use the `Saline_2m` cohort [`#3_TMTmodel_Saline_8w_1`–`6`, `n = 6`]. An additional 12-month wild-type reference archive `WT_12m`, `n = 3` brains, is archived alongside the repository files for reference and was not included in the 1–9-month manuscript analyses.)*
    - Includes post-digitization single-cell coordinate/intensity files (e.g., `WT_1m/#4_APPmodel_Ctr1m_1_2022_1104_1550/` with reference raw `.bin` planes `200000.bin–200500.bin` under `/172000/172000_176260/`) and Aβ plaque extractions (e.g., `APP_9m/#4_APPmodel_Abeta_APP9m_1/`).
 3. **Statistical Analysis Outputs (`Results_of_Statistical_Analysis_of_Cell_Distributions/`):**
    - Regional and single-cell regression, onset, and risk-analysis binary/tabular outputs across all cohorts.
@@ -131,7 +130,7 @@ python script/MultiChannelVerification-rank-simple-dsb.py \
   param/Neuronomics/#4_APPmodel_Ctr1m_1_2022_1104_1550/param_multichannel-rank.json -p 5
 ```
 **(1.1.9) pdfCluster-Based Cell Type Classification**
-- **Notebook:** `script/1-1-9_pdfCluster.ipynb`
+- **Notebook:** `script/1-1-9_pdfCluster.ipynb` *(for 2-channel `WT_2m` Neuron Atlas brains [`BOBO-1` + `NeuN` only], `NeuN_positive` is copied into the `Iba1` slot solely to preserve 3-channel binary/CSV schema compatibility; unused in microglial analyses)*
 
 **(1.1.10) Creating a 50 µm Voxel Neuron Density Image**
 - **Notebook:** `script/1-1-10_Neuron_50um_image_making.ipynb`
